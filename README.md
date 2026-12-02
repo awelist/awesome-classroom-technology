@@ -32,6 +32,7 @@ Tools for organizing classrooms, managing assignments, and tracking student prog
 
 Platforms designed to increase participation, interaction, and active learning.
 
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) — Browser-based physics bridge-building simulation with timber, rope, iron, and steel, real-time stress colours, slow-motion break replays, 60 levels, and a sandbox editor.
 - [Kahoot!](https://kahoot.com/) — Game-based learning platform for quizzes and interactive activities.
 - [Nearpod](https://nearpod.com/) — Interactive lesson platform with real-time student engagement tools.
 - [Mentimeter](https://www.mentimeter.com/) — Live polling and interactive presentation platform.
