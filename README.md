@@ -35,6 +35,7 @@ Platforms designed to increase participation, interaction, and active learning.
 - [Kahoot!](https://kahoot.com/) — Game-based learning platform for quizzes and interactive activities.
 - [Nearpod](https://nearpod.com/) — Interactive lesson platform with real-time student engagement tools.
 - [Mentimeter](https://www.mentimeter.com/) — Live polling and interactive presentation platform.
+- [Spin The Wheel](https://spinthewheel.date) — Free browser wheel spinner and random picker for classroom picks, team splits, and yes/no decisions.
 
 ## Assessment & Feedback
 
