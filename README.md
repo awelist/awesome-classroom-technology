@@ -76,6 +76,7 @@ Tools designed to support diverse learners and improve accessibility.
 - [Microsoft Immersive Reader](https://www.microsoft.com/en-us/education/products/learning-tools) — Tool for improving reading comprehension and accessibility.
 - [Read&Write](https://www.texthelp.com/products/read-and-write/) — Literacy support tool for reading and writing assistance.
 - [Otter.ai](https://otter.ai/) — AI-powered transcription tool for lectures and classroom discussions.
+- [SpokesX Video Caption Readability Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) — Free browser-based WebVTT and SRT subtitle validator that checks lecture and educational video captions for line length (CPL), reading speed (CPS), and cue dwell duration.
 
 ## Related Awesome Lists
 
