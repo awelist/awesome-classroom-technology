@@ -27,6 +27,7 @@ Tools for organizing classrooms, managing assignments, and tracking student prog
 - [Google Classroom](https://classroom.google.com/) — Platform for managing assignments, communication, and classroom workflows.
 - [ClassDojo](https://www.classdojo.com/) — Classroom management and communication platform for teachers, students, and parents.
 - [TeacherKit](https://www.teacherkit.com/) — Classroom management tool for attendance, grading, and behavior tracking.
+- [Visual Timer](https://visualtimer.org/) — Free browser-based countdown timer with a shrinking visual circle, full-screen mode for classroom projectors and an end-of-time alarm; no sign-up or app install.
 
 ## Student Engagement & Interaction
 
