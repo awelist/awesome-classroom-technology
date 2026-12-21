@@ -42,6 +42,7 @@ Platforms designed to increase participation, interaction, and active learning.
 Tools for evaluating student performance and providing feedback.
 
 - [Gradescope](https://www.gradescope.com/) — Assessment and grading platform with AI-assisted workflows.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Free browser-private medical education platform with 52 evidence-based self-assessment quizzes across 28 specialties, 60 clinical calculators, and localized methodology centers in 15 languages.
 - [Quizizz](https://quizizz.com/) — Interactive quiz platform for formative assessment.
 - [Socrative](https://www.socrative.com/) — Classroom response system for quizzes and real-time feedback.
 
