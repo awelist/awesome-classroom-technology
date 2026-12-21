@@ -32,6 +32,7 @@ Tools for organizing classrooms, managing assignments, and tracking student prog
 
 Platforms designed to increase participation, interaction, and active learning.
 
+- [DrawMini](https://drawmini.com) — Free Paint 11 layout drawing tool in the browser for students without Windows, no account and no AI.
 - [Kahoot!](https://kahoot.com/) — Game-based learning platform for quizzes and interactive activities.
 - [Nearpod](https://nearpod.com/) — Interactive lesson platform with real-time student engagement tools.
 - [Mentimeter](https://www.mentimeter.com/) — Live polling and interactive presentation platform.
