@@ -36,6 +36,7 @@ Platforms designed to increase participation, interaction, and active learning.
 - [Nearpod](https://nearpod.com/) — Interactive lesson platform with real-time student engagement tools.
 - [Mentimeter](https://www.mentimeter.com/) — Live polling and interactive presentation platform.
 - [SpinWheelNames](https://spinwheelnames.com/classroom-name-picker) — Free, ad-supported classroom name picker wheel with weighted odds, elimination mode, CSV import, share links and a hide-absent-students option; optional Premium removes ads.
+- [PuzzleBindery Crossword Maker](https://puzzlebindery.com/crossword-maker) — Free crossword maker where teachers type words and clues and get a printable puzzle with an answer key, as PDF, PNG or JPG, with no signup.
 
 ## Assessment & Feedback
 
