@@ -52,6 +52,7 @@ Tools for delivering lessons, presentations, and educational content.
 - [Microsoft PowerPoint](https://www.microsoft.com/en-us/microsoft-365/powerpoint) — Presentation software widely used in classrooms.
 - [Google Slides](https://www.google.com/slides/about/) — Cloud-based presentation tool for collaborative lesson creation.
 - [Prezi](https://prezi.com/) — Dynamic presentation platform for engaging visual storytelling.
+- [SkillXM (LianXueBao)](https://skillxm.cn/) — Free primary-school teaching tools for Chinese, maths and English, including worksheet and handwriting-practice generators with printable PDF export.
 
 ## Collaboration & Communication
 
