@@ -44,6 +44,7 @@ Tools for evaluating student performance and providing feedback.
 - [Gradescope](https://www.gradescope.com/) — Assessment and grading platform with AI-assisted workflows.
 - [Quizizz](https://quizizz.com/) — Interactive quiz platform for formative assessment.
 - [Socrative](https://www.socrative.com/) — Classroom response system for quizzes and real-time feedback.
+- [World Geography](https://world-geography.com/world-map-quiz/) — Free, no-login browser map quiz platform for K-12 Chromebooks with interactive country, capital, and flag drills plus a custom CC BY 4.0 printable blank map and QR self-check builder.
 
 ## Content Delivery & Presentation
 
