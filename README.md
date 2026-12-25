@@ -36,6 +36,7 @@ Platforms designed to increase participation, interaction, and active learning.
 - [Nearpod](https://nearpod.com/) — Interactive lesson platform with real-time student engagement tools.
 - [Mentimeter](https://www.mentimeter.com/) — Live polling and interactive presentation platform.
 - [SpinWheelNames](https://spinwheelnames.com/classroom-name-picker) — Free, ad-supported classroom name picker wheel with weighted odds, elimination mode, CSV import, share links and a hide-absent-students option; optional Premium removes ads.
+- [Free Printable Certificate Templates](https://z-ax.com/certificatemaker/free-certificate-templates/) - Free in-browser editor for student awards (student of the month, perfect attendance, sports), with no sign-up and no watermark; type the name, then print or save as PDF. An optional Android app adds batch certificates from a CSV list of names.
 
 ## Assessment & Feedback
 
