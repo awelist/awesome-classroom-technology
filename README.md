@@ -35,6 +35,7 @@ Platforms designed to increase participation, interaction, and active learning.
 - [Kahoot!](https://kahoot.com/) — Game-based learning platform for quizzes and interactive activities.
 - [Nearpod](https://nearpod.com/) — Interactive lesson platform with real-time student engagement tools.
 - [Mentimeter](https://www.mentimeter.com/) — Live polling and interactive presentation platform.
+- [Free Printable Certificate Templates](https://z-ax.com/certificatemaker/free-certificate-templates/) - Free in-browser editor for classroom award certificates (student of the month, perfect attendance, sports awards) with no sign-up and no watermark; type the name, then print or save as PDF. An optional Android app (ad-supported, paid Pro) adds one certificate per name from a CSV list.
 - [SpinWheelNames](https://spinwheelnames.com/classroom-name-picker) — Free, ad-supported classroom name picker wheel with weighted odds, elimination mode, CSV import, share links and a hide-absent-students option; optional Premium removes ads.
 
 ## Assessment & Feedback
