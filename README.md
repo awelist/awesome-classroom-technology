@@ -34,7 +34,8 @@ Platforms designed to increase participation, interaction, and active learning.
 - [Kahoot!](https://kahoot.com/) — Game-based learning platform for quizzes and interactive activities.
 - [Nearpod](https://nearpod.com/) — Interactive lesson platform with real-time student engagement tools.
 - [Mentimeter](https://www.mentimeter.com/) — Live polling and interactive presentation platform.
-- [SpinWheelNames](https://spinwheelnames.com/classroom-name-picker) — Free, ad-supported classroom name picker wheel with weighted odds, elimination mode, CSV import, share links and a hide-absent-students option; optional Premium removes ads.
+- [SpinWheelNames](https://spinwheelnames.com/classroom-name-picker) — Classroom name picker wheel with weighted odds, elimination mode, CSV import, share links and a hide-absent-students option.
+- [SpinWheelSocial](https://spinwheelsocial.com/classroom-wheel) – Browser-based classroom wheel for random student selection and discussion prompts, with reusable class rosters, no-repeat selection, projector mode, accessibility controls, and LMS embeds.
 
 ## Assessment & Feedback
 
@@ -43,6 +44,7 @@ Tools for evaluating student performance and providing feedback.
 - [Gradescope](https://www.gradescope.com/) — Assessment and grading platform with AI-assisted workflows.
 - [Quizizz](https://quizizz.com/) — Interactive quiz platform for formative assessment.
 - [Socrative](https://www.socrative.com/) — Classroom response system for quizzes and real-time feedback.
+- [GradeCalculator.top](https://gradecalculator.top/) – Collection of browser-based grading tools for teachers and students, including EZ grading charts, weighted grade calculations, final exam targets, grade curves, and grading-scale conversions.
 
 ## Content Delivery & Presentation
 
